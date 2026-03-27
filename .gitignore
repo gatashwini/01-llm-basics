@@ -1,3 +1,18 @@
+# API keys - never upload these
 .env
+
+# Jupyter clutter
+.ipynb_checkpoints/
+*.ipynb
+Untitled.ipynb
+Untitled1.ipynb
+temp.ipynb
+
+# Python clutter
 __pycache__/
 *.pyc
+*.pyo
+
+# Scratch files
+scratch.py
+temp.py
